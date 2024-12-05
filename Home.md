@@ -6,7 +6,7 @@
 
 [Database Schema](https://github.com/jacknystrom/Penny-planner/wiki/Database-Schema)
 
-Metrics:
+[Metrics](https://github.com/jacknystrom/Penny-planner/wiki/Metrics)
 
 API Documentation:
 
