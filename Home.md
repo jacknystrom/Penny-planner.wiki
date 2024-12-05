@@ -8,7 +8,7 @@
 
 [Metrics](https://github.com/jacknystrom/Penny-planner/wiki/Metrics)
 
-API Documentation:
+[API Documentation](https://github.com/jacknystrom/Penny-planner/wiki/API-Documentation)
 
 Backend Services:
 
