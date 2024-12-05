@@ -2,7 +2,7 @@
 
 [Architecture](https://github.com/jacknystrom/Penny-planner/wiki/Architecture)
 
-UX Flow:
+[UX Flow](https://github.com/jacknystrom/Penny-planner/wiki/UX-Flow)
 
 Database Schema:
 
