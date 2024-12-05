@@ -4,7 +4,7 @@
 
 [UX Flow](https://github.com/jacknystrom/Penny-planner/wiki/UX-Flow)
 
-Database Schema:
+[Database Schema](https://github.com/jacknystrom/Penny-planner/wiki/Database-Schema)
 
 Metrics:
 
