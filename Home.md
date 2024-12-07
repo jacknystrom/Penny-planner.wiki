@@ -1,4 +1,6 @@
- [Overview](https://github.com/jacknystrom/Penny-planner/wiki/Overview)
+![Logo](https://github.com/user-attachments/assets/0b35fef3-203b-4704-b92d-0c69bae3eadf)
+
+[Overview](https://github.com/jacknystrom/Penny-planner/wiki/Overview)
 
 [Architecture](https://github.com/jacknystrom/Penny-planner/wiki/Architecture)
 
