@@ -1,3 +1,5 @@
+![Logo](https://github.com/user-attachments/assets/0b35fef3-203b-4704-b92d-0c69bae3eadf)
+
 # Purpose: 
 Document the Web APIs and your own cloud functions used by the app, including endpoints, request methods, and data formats.
 # API Endpoints: 
