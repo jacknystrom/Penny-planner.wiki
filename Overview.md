@@ -11,11 +11,19 @@ Take control of your finances and make saving fun with BrokeLess! Whether you're
 # Main Features
 
 Savings Challenges
+
 Custom Challenges
+
 Expense Tracking
+
 Progress Visualization
+
 Reminders and Notifications
 
 # Technologies
 
-(e.g., Dart/Flutter, FlutterFlow, Firestore, Firebase):
+Dart and Flutter are the languages being used.
+
+FlutterFlow is being used for the environments.
+
+Firestore and Firebase are being used for the backend services.
