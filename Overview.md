@@ -6,7 +6,7 @@ The purpose of this app is to empower users to develop healthy financial habits 
 
 # Description
 
-
+Take control of your finances and make saving fun with BrokeLess! Whether you're looking to save for a big purchase, break bad spending habits, or gain better insights into your expenses, this app is your ultimate financial companion. Some key features are the savings challenges, custom challenges,  expense tracking, progress visualization, reminders and notifications. Whether you're a seasoned saver or just starting your journey to financial freedom, BrokeLess makes saving money simple, rewarding, and fun. Challenge yourself today and watch your savings grow!
 
 # Main Features
 
