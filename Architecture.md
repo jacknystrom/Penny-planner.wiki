@@ -6,7 +6,7 @@ The purpose of the app is to enable users to save money effectively by offering 
 
 # Architecture Diagram
 
-Visual representation of the system architecture, showing the interaction between different components.
+![Architecture Diagram](https://github.com/jacknystrom/Penny-planner/blob/main/src/Archetecture%20Diagrham.png)
 
 # Frontend Architecture
 
