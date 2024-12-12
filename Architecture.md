@@ -18,13 +18,13 @@ The Login screen is for the users to login. It uses the firebase authentication 
 
 The Onboarding screen is where the user inputs relevant data for the app for their profile. It updates the info in the backend user JSON file then navigates to the home page.
 
-The Home screen holds most of the information, it has thee current challenges for the user and navigation to the pre-defined challenges, challenges the user can create, completed challenges, Plaid, and settings. It has navigation to other pages and drop down sheets, and the list view of the current challenges.
+The Home screen holds most of the information, it has thee current challenges for the user and navigation to the pre-defined challenges, challenges the user can create, completed challenges, Plaid, and settings. It has navigation to other pages and bottom sheets, and the list view of the current challenges.
 
-The Pre-defined Challenges screen 
+The Pre-defined Challenges screen has the pre-defined challenges on a bottom sheet. It updates the task JSON file from the back end with the new task for the user with the criteria for the challenge.
 
-The Custom Challenges screen
+The Custom Challenges screen has the user input the name, how much they want to save for the challenge, a description for the challenge, and a date for this goal. It updates the task backend JSON file for the user and then navigates back to the home page.
 
-The Completed screen
+The Completed screen 
 
 The Settings screen
 
