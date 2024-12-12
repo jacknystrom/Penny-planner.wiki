@@ -11,14 +11,23 @@ The purpose of the app is to enable users to save money effectively by offering 
 # Frontend Architecture
 
 The Welcome screen is the first screen you see when you open the app. It includes navigation logic to transition to login or signup screens.
-The Signup screen is for the users to sign up with the authentication from firebase to collect the email and password and navigates to the onboarding.
-The Login screen is for the users to login where the firebase authentication to authenticate the email and password then navigate to the home screen once the user is logged in.
-The Onboarding screen is where the user inputs relevant data for the app for their profile which updates the backend database then navigates to the home page.
-The Home screen 
-The Pre-defined Challenges screen
+
+The Signup screen is for the users to sign up. It collects the authentication with firebase authentication collecting the email and password and navigates to the onboarding screen.
+
+The Login screen is for the users to login. It uses the firebase authentication to authenticate the email and password then navigates to the home screen once the user is logged in.
+
+The Onboarding screen is where the user inputs relevant data for the app for their profile. It updates the info in the backend user JSON file then navigates to the home page.
+
+The Home screen holds most of the information, it has thee current challenges for the user and navigation to the pre-defined challenges, challenges the user can create, completed challenges, Plaid, and settings. It has navigation to other pages and drop down sheets, and the list view of the current challenges.
+
+The Pre-defined Challenges screen 
+
 The Custom Challenges screen
+
 The Completed screen
+
 The Settings screen
+
 The Details screen
 
 # Backend Architecture
