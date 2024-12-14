@@ -30,7 +30,7 @@ Additionally, the Home and Completed Pages integrate with the Plaid API, enablin
 
 ![Visual1](https://github.com/jacknystrom/Penny-planner/blob/main/src/Visual%20of%20Pages1.png)
 
-![Visual2]()
+![Visual2](https://github.com/jacknystrom/Penny-planner/blob/main/src/Visual2.png)
 
 ![Visual3](https://github.com/jacknystrom/Penny-planner/blob/main/src/Visual%20of%20Pages3.png)
 
