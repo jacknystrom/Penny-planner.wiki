@@ -6,7 +6,9 @@ The app's Firestore database is organized into two primary collections: Users an
 
 # Database Diagram: 
 
-Visual representation of the collections and documents.
+![Users](https://github.com/jacknystrom/Penny-planner/blob/main/src/DatabaseUser.png)
+
+![Tasks](https://github.com/jacknystrom/Penny-planner/blob/main/src/DatabaseTask.png)
 
 # Collections and Documents:
 
