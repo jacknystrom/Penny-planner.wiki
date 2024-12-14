@@ -24,14 +24,14 @@ The Pre-defined Challenges screen has the pre-defined challenges on a bottom she
 
 The Custom Challenges screen has the user input the name, how much they want to save for the challenge, a description for the challenge, and a date for this goal. It updates the task backend JSON file for the user and then navigates back to the home page.
 
-The Completed screen 
+The Completed screen has all the challenges the user has completed. This checks if the challenge is past its due date and shows those tasks that are past there due dates.
 
-The Settings screen
+The Settings screen has all the settings the user can change. This updates the user's preferences in the backend and switches some of the settings of the app like notifications and light or dark mode.
 
-The Details screen
+The Details screen shows the details of the specific challenge. It queries the backend JSON file for the details, incrementing goal and time frame, final goal and time, name, description, and amount saved. It also updates the backend JSON file to update the incrementing goal date or final goal date.
+
+The Challenge component shows the challenge name, progress, goal and current amount saved. This is quiring the backed JSON of the task to get the information.
 
 # Backend Architecture
 
-The backend architecture 
-
-Overview of the backend structure, including the server, database, and third-party services.
+The backend has the authentication for users to signup and login, database where the JSON files are stored for the user and challenges, analytics for the metrics on the app, notifications that the app sends out, and cloud functions.
