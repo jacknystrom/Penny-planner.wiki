@@ -1,76 +1,129 @@
 ![Logo](https://github.com/user-attachments/assets/0b35fef3-203b-4704-b92d-0c69bae3eadf)
 
 # Purpose: 
-Detail the structure of the Firestore database used in the app.
+
+The app's Firestore database is organized into two primary collections: Users and Tasks, with a relational structure implemented through reference fields.
+
 # Database Diagram: 
+
 Visual representation of the collections and documents.
+
 # Collections and Documents:
- Description of each collection and the structure of its documents.
+
+**Users Collection**
+
+Document ID:
+
+Each document in the Users collection represents a unique user, identified by a uid.
+
+**Tasks Collection**
+
+Document ID:
+
+Each document in the Tasks collection represents a task created by a user.
+
 # Fields and Data Types: 
-Details of the fields within each document, including data types and any relationships between collections.
+
+**Users Collection**
+
+Fields:
+
+age (number): The age of the user.
+
+created_time (timestamp): The timestamp when the user was created in the system.
+
+display_name (string): The name displayed for the user.
+
+email (string): The user's email address.
+
+nps (boolean): A flag indicating whether the user participates in Net Promoter Score (NPS) surveys.
+
+nps_score (number): The user's NPS score, if applicable.
+
+nps_text_response (string): The textual feedback provided by the user for the NPS survey.
+
+preferred_progress_bar (string): The user's preference for a specific progress bar style or type.
+
+type_of_income (string): The user's income category or type.
+
+uid (string): A unique identifier for the user, used to link related data.
+
+**Tasks Collection**
+
+Fields:
+
+amount_saved (number): The amount saved toward the task's goal.
+
+complete (boolean): A flag indicating whether the task is completed.
+
+description (string): A brief description of the task.
+
+due_date (timestamp): The task's deadline.
+
+goal_savings (number): The financial goal for the task.
+
+last_edited (timestamp): The timestamp of the last edit to the task.
+
+owner (/Users/ reference): A reference to the corresponding user in the Users collection.
+
+pointsadded (boolean): A flag indicating whether points have been added for completing the task.
+
+project_name (string): The name of the project or category associated with the task.
+
+time_created (timestamp): The timestamp when the task was created.
+
 # JSON Schema: 
 305Soft standard JSON schema
 
 **Users JSON Schema**
 
-age
-(number)
+{
 
-created_time
-(timestamp)
+  "age": "number",
 
-display_name
-(string)
+  "created_time": "timestamp",
+  
+  "display_name": "string",
 
-email
-(string)
+  "email": "string",
 
-nps
-(boolean)
+  "nps": "boolean",
 
-nps_score
-(number)
+  "nps_score": "number",
 
-nps_text_response
-(string)
+  "nps_text_response": "string",
 
-preferred_progress_bar
-(string)
+  "preferred_progress_bar": "string",
 
-type_of_income
-(string)
+  "type_of_income": "string",
 
-uid
+  "uid": "string"
+
+}
+
 
 **Task JSON Schema**
 
-amount_saved
-(number)
+{
 
-complete
-(boolean)
+  "amount_saved": "number",
 
-description
-(string)
+  "complete": "boolean",
 
-due_date
-(timestamp)
+  "description": "string",
 
-goal_savings
-(number)
+  "due_date": "timestamp",
 
-last_edited
-(timestamp)
+  "goal_savings": "number",
 
-owner
-/Users/
-(reference)
+  "last_edited": "timestamp",
 
-pointsadded
-(boolean)
+  "owner": "/Users/reference",
 
-project_name
-(string)
+  "pointsadded": "boolean",
 
-time_created
-(timestamp)
+  "project_name": "string",
+
+  "time_created": "timestamp"
+
+}
