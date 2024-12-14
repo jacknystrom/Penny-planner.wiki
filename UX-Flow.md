@@ -27,6 +27,14 @@ Both the Home and Completed Pages provide access to the Settings Page, where use
 Additionally, the Home and Completed Pages integrate with the Plaid API, enabling users to link a bank account to track spending directly within the app.
 
 # Wireframes: 
-Visual sketches of each app screen.
+
+![Visual1](https://github.com/jacknystrom/Penny-planner/blob/main/src/Visual%20of%20Pages1.png)
+
+![Visual2](https://github.com/jacknystrom/Penny-planner/blob/main/src/Visual%20of%20Pages2.png)
+
+![Visual3](https://github.com/jacknystrom/Penny-planner/blob/main/src/Visual%20of%20Pages3.png)
+
+![Visual4](https://github.com/jacknystrom/Penny-planner/blob/main/src/Visual%20of%20Pages4.png)
+
 # App Screen Flow: 
 Flowchart showing the sequence of user interactions and transitions between screens.
