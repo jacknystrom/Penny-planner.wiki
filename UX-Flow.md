@@ -30,11 +30,12 @@ Additionally, the Home and Completed Pages integrate with the Plaid API, enablin
 
 ![Visual1](https://github.com/jacknystrom/Penny-planner/blob/main/src/Visual%20of%20Pages1.png)
 
-![Visual2](https://github.com/jacknystrom/Penny-planner/blob/main/src/Visual%20of%20Pages2.png)
+![Visual2]()
 
 ![Visual3](https://github.com/jacknystrom/Penny-planner/blob/main/src/Visual%20of%20Pages3.png)
 
 ![Visual4](https://github.com/jacknystrom/Penny-planner/blob/main/src/Visual%20of%20Pages4.png)
 
 # App Screen Flow: 
-Flowchart showing the sequence of user interactions and transitions between screens.
+
+![UXFlow](https://github.com/jacknystrom/Penny-planner/blob/main/src/UXFlow.png)
